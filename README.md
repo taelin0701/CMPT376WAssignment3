@@ -12,11 +12,17 @@ First, get the project files from GitHub. Then install the program using `pip in
 
 ## Using the program
 
-Run the following command after you have found the correct folder:
+Run the following command after you have found the folder that contains the csv file to be scanned:
 
-`loglens --input mylog.csv --severity error`
+Follow the format: `loglens --input mylog.csv --severity error`
 
-The software scans your log, fixes mistakes, and shows you what went wrong. You will see a number once it is finished. You can also run it on real production files without worrying about any side effects.
+Ex. `python loglens.py --file data/sample_logs.csv --level ERROR`
+Expected output:
+
+```text
+Records matching ERROR: 2
+```
+This means the sample file already has 2 `ERROR`. LogLens counts them and leaves the file unchanged. It does not diagnose or fix the errors. However, it is helpful for the debugging process. 
 
 ## Input format
 
@@ -24,4 +30,4 @@ The input should be a CSV file. Log files tend to have fields describing the tim
 
 ## Questions
 
-If something doesn't work, just contact the developers or create an issue. Make sure you describe the problem so somebody can help. This is a basic tool, so the instructions should be pretty obvious.
+If something doesn't work, just contact the developers or create an issue. Make sure you describe the problem so somebody can help. 
