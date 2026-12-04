@@ -28,7 +28,7 @@ First, take a CSV file from your logging system and put it in the project direct
 
 python loglens.py data/sample_logs.csv
 
-For your own files, type `python loglens.py --file /Users/alex/Desktop/system-log.csv --level error`. This will print results when the analysis is over. The sample file is inside the `data` folder. Its path from the repository root is [data/sample_logs.csv](../data/sample_logs.csv). LogLens reads the file locally, leaves it unchanged, and sends no log data outside your computer.
+The sample file is inside the `data` folder. Its path from the repository root is [data/sample_logs.csv](../data/sample_logs.csv). LogLens reads the file locally, leaves it unchanged, and sends no log data outside your computer.
 
 
 ## Problems and fixes
