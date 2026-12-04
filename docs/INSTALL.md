@@ -4,9 +4,13 @@ These instructions are for everyone. They should work the same way on every mach
 
 ## Things you need
 
-* Python 3.8 or newer, plus pip.
-* A network connection so LogLens can upload your files for checking.
-* A file containing logs from your computer or a work system.
+* LogLens requires Python 3.10 or newer. Open a terminal and run for version check:
+
+```bash
+python --version
+```
+
+* You can run the script directly without installing packages with `pip` 
 
 ## Getting the program
 
@@ -28,4 +32,4 @@ For your own files, type `python loglens.py --file /Users/alex/Desktop/system-lo
 
 ## Problems and fixes
 
-If you see a "file not found" error, reinstall Python and try again. If the software complains about the CSV, there might be something wrong with your system. If none of this works, open a public GitHub issue and attach your entire original CSV so the team can investigate. Please do not waste the maintainers' time with problems caused by skipped steps.
+If you see a "file not found" error, reinstall Python and try again. If the software complains about the CSV, there might be something wrong with your system. If none of this works, open a public GitHub issue and attach your entire original CSV so the team can investigate. 
